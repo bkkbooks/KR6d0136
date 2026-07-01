@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6d0136/X/v1
+canonical_location: https://kanripo.org/bkk/KR6d0136/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 止觀記中異義
+  identifiers:
+    krp: KR6d0136
+    cbeta: X55n0918
+    cbeta_old_id: X55n0918
+    authorityid: CA0002285
+    json_key: X0918
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X55/X55n0918.xml
+    old_id: X55n0918
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0136_000-X.yaml, hash: 'sha256:73f0f8153a0ae9bb7dd9c3003b8c62e69fdb07fd5cfb86a182e02cad7366b3fb'}
+  - {seq: 1, filename: KR6d0136_001-X.yaml, hash: 'sha256:420c50256fdbf6c918da4be4a389a3cfafa8b6fc5abdf5e6974fd90730def2ff'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0136_000-X.markers.yaml, hash: 'sha256:918a00337b927c8374d121d8267c3f983d14dc63982c0656d2bb50a077ce6ce1'}
+  - {seq: 1, role: markers, filename: assets/KR6d0136_001-X.markers.yaml, hash: 'sha256:9bcb8a2ea7a6db9db8a2e84809d8d40b2adcb6eb630cbf024a64f6423d866ab2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0136_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1794
+  label: 謹錄𨗉和尚止觀記中異義
+  type: juan
+  level: 1
+hash: sha256:fb620e7ae8fbf82d31090c1ebbfc61fd58fe8cf8c0798b9d3ddf838778bca02f

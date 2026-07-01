@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0136/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 止觀記中異義
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X55/X55n0918.xml
+    old_id: X55n0918
+hash: sha256:73f0f8153a0ae9bb7dd9c3003b8c62e69fdb07fd5cfb86a182e02cad7366b3fb
