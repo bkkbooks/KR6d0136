@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0136_000.yaml, hash: 'sha256:73f0f8153a0ae9bb7dd9c3003b8c62e69fdb07fd5cfb86a182e02cad7366b3fb'}
-  - {seq: 1, filename: KR6d0136_001.yaml, hash: 'sha256:fd097cd78eb7e76ddef73f23d1649a8c2e2cbf8abf12821e3d5d1c46f0cfe935'}
+  - {seq: 1, filename: KR6d0136_001.yaml, hash: 'sha256:420c50256fdbf6c918da4be4a389a3cfafa8b6fc5abdf5e6974fd90730def2ff'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6d0136_001.markers.yaml, hash: 'sha256:562db30ddb13655d2d49745bbb64d31984d840d5c37b77fe051e7ac0de659714'}
+  - {seq: 0, role: markers, filename: assets/KR6d0136_000.markers.yaml, hash: 'sha256:9ad9dbbe161ae460fcd97c7b2c5ff8c1afdd5e2ef5d58c0f56763858a26bf738'}
+  - {seq: 1, role: markers, filename: assets/KR6d0136_001.markers.yaml, hash: 'sha256:23f08965b7942a94661a5ff1c648f03ca56faff4b5d9e4a4313f7a0f9b5db81f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 謹錄𨗉和尚止觀記中異義
   type: juan
   level: 1
-hash: sha256:55739d3684fb858f6e5fff90da8df521939e67dafaa65a3752cd16152126dc58
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e722b8b9de71ebd891bc205a8b4d2263c8b3655a3c9eaa7c4b38dba26c622049
