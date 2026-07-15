@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0136/v1
 canonical_location: https://kanripo.org/bkk/KR6d0136/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 止觀記中異義
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0136_000.yaml, hash: 'sha256:73f0f8153a0ae9bb7dd9c3003b8c62e69fdb07fd5cfb86a182e02cad7366b3fb'}
-  - {seq: 1, filename: KR6d0136_001.yaml, hash: 'sha256:420c50256fdbf6c918da4be4a389a3cfafa8b6fc5abdf5e6974fd90730def2ff'}
+  - {seq: 1, filename: KR6d0136_001.yaml, hash: 'sha256:9fe53323d064ae5d5c3eaa5bd7d7ab4aea21779ab4ebc705f08e7ead5f3057ee'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6d0136_000.markers.yaml, hash: 'sha256:9ad9dbbe161ae460fcd97c7b2c5ff8c1afdd5e2ef5d58c0f56763858a26bf738'}
-  - {seq: 1, role: markers, filename: assets/KR6d0136_001.markers.yaml, hash: 'sha256:23f08965b7942a94661a5ff1c648f03ca56faff4b5d9e4a4313f7a0f9b5db81f'}
+  - {seq: 1, role: markers, filename: assets/KR6d0136_001.markers.yaml, hash: 'sha256:b82f08952560cd39fdd9ada4b45d38d379e5d922f88f01f6121397d8d8fcaa2d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 謹錄𨗉和尚止觀記中異義
   type: juan
   level: 1
-hash: sha256:e722b8b9de71ebd891bc205a8b4d2263c8b3655a3c9eaa7c4b38dba26c622049
+hash: sha256:beced88fac8afc050d5af16a0ae29136041cd4e776b5fdfd9132c1b90e11fbe3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
